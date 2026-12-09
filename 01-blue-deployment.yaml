@@ -24,4 +24,4 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: yeswanthrepaka/blue:0.0.1
+        image: yeswanthrepaka/blue-green:0.0.1
