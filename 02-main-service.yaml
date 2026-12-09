@@ -1,3 +1,5 @@
+# kubectl patch service nginx -p '{"spec":{"selector":{"version":"green"}}}'
+
 apiVersion: v1
 kind: Service
 
