@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Deployment
+
+metadata:
+  name: nginx-blue
+  labels:
+    project: roboshop
+    tier: frontend
+    version: blue
+
+spec:
+  replicas: 3
+  matchLabels:
+    project: roboshop
+    tier: frontend
+    version: blue
+  template:
+    metadata:
+      project: roboshop
+      tier: frontend
+      version: blue
+    spec:
+      containers:
+      - name: nginx
+        image: yeswanthrepaka/blue:0.0.1
